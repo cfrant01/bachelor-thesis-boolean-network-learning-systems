@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bachelor's Thesis</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        font-family: system-ui, sans-serif;
+      }
+
+      header {
+        align-items: center;
+        display: flex;
+        gap: 1rem;
+        justify-content: space-between;
+        padding: 0.75rem 1rem;
+      }
+
+      h1 {
+        font-size: 1rem;
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      main {
+        flex: 1;
+        min-height: 0;
+      }
+
+      iframe {
+        border: 0;
+        height: 100%;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Bachelor's Thesis</h1>
+      <a href="thesis_CF.pdf">Open or download the PDF</a>
+    </header>
+    <main>
+      <iframe src="thesis_CF.pdf" title="Bachelor's thesis PDF">
+        <p>Your browser can't display this PDF. <a href="thesis_CF.pdf">Open the thesis PDF</a>.</p>
+      </iframe>
+    </main>
+  </body>
+</html>
